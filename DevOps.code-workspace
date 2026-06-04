@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../../Nouveau dossier"
+		},
+		{
+			"path": "../../Cours d'HTML - CSS"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Cours d'HTML - CSS"
+	}
+}
